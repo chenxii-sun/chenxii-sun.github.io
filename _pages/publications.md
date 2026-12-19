@@ -234,7 +234,7 @@ description: ""
     </div>
 
     <div class="paper-status">
-      Under review at <em>Operations Research</em>
+      Major revision at <em>Operations Research</em>
     </div>
 
     <div class="paper-buttons">
@@ -294,7 +294,7 @@ description: ""
     </div>
 
     <div class="paper-status">
-      Submitted to <em>Production and Operations Management</em>
+      Under review at <em>Operations Research</em>
     </div>
 
     <div class="paper-buttons">
