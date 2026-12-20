@@ -230,7 +230,7 @@ description: ""
     </div>
 
     <div class="paper-authors">
-      Chenxi Sun and Xiting Gong
+       Xiting Gong and Chenxi Sun
     </div>
 
     <div class="paper-status">
