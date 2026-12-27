@@ -294,7 +294,7 @@ description: ""
     </div>
 
     <div class="paper-status">
-      Under review at <em>Production and Operations Management </em>
+      Major revision at <em>Production and Operations Management </em>
     </div>
 
     <div class="paper-buttons">
